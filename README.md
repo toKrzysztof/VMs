@@ -1,0 +1,1 @@
+Repo for tinkering with VMs, OSes, ansible, terraform, proxmox, kubernetes and other useful stuff
